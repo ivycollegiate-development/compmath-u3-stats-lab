@@ -1,5 +1,3 @@
----
-
 ## Before you start — every session
 
 You work on the class VS Code server, in your own clone of this repo.
